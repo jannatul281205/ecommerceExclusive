@@ -1,0 +1,466 @@
+/* All Common CSS Part Start  */
+* {
+  margin: 0;
+  padding: 0;
+  outline: 0;
+  box-sizing: border-box;
+}
+a,
+a:hover {
+  display: inline-block;
+  text-decoration: none;
+}
+ul,
+ol {
+  list-style-type: none;
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+  margin: 0;
+  padding: 0;
+  line-height: 0.8;
+}
+/* All Common CSS Part End  */
+
+/* Header Top Part Start  */
+#headerTop {
+  background: #000000;
+  padding: 12px 0px;
+}
+#headerTop h5 {
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  color: #fafafa;
+}
+#headerTop span {
+  font-weight: 600;
+  position: relative;
+}
+#headerTop span::after {
+  height: 1px;
+  width: 68px;
+  background: #fafafa;
+  position: absolute;
+  content: "";
+  bottom: 0%;
+  left: 0%;
+}
+/* Header Top Part End  */
+
+/* Header Part Start  */
+.navbar {
+  padding-top: 42px;
+  padding-bottom: 14px;
+}
+.nav-link {
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  color: #000000;
+  margin-left: 15px;
+  margin-right: 15px;
+  position: relative;
+}
+.nav-link::after {
+  position: absolute;
+  height: 1px;
+  width: 48px;
+  background: #000000;
+  content: "";
+  bottom: 20%;
+  left: 12%;
+  opacity: 0;
+  transition: 0.4s;
+}
+.nav-link:hover::after {
+  opacity: 1;
+}
+.nav-link:hover {
+  color: #000000;
+}
+.searchHeader {
+  width: 243px;
+  position: relative;
+}
+.searchHeader::placeholder {
+  padding-top: 10px;
+  padding-bottom: 10px;
+  padding-left: 15px;
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-size: 12px;
+  color: #000000;
+}
+.searchIcon i {
+  position: absolute;
+  top: 57%;
+  right: 14%;
+  color: #000000;
+}
+
+.headerIcon i {
+  color: #000000;
+  font-size: 20px;
+  padding-left: 4px;
+  padding-top: 10px;
+}
+.headerIcon i:first-child {
+  padding-left: 10px;
+}
+/* Header Part End  */
+
+/* Banner Part Start  */
+#bannerPart {
+  border-top: 1px solid #000000;
+}
+.bannerLeft h5:first-child {
+  padding-top: 24px;
+}
+.bannerLeft h5:last-child {
+  padding-bottom: 60px;
+}
+.bannerLeft h5 {
+  padding-top: 16px;
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  color: #000000;
+  margin-right: 91px;
+  border-right: 1px solid #000000;
+}
+.bannerBg {
+  background: url(../images/banner.png);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  padding-top: 40px;
+}
+.bannerFlex {
+  display: flex;
+  align-items: center;
+  padding-left: 35px;
+}
+.bannerFlex i {
+  font-size: 50px;
+  color: white;
+}
+.bannerBg h6 {
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  color: #fafafa;
+}
+.bannerBg h1 {
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  font-size: 43px;
+  line-height: 60px;
+  color: #fafafa;
+  padding-left: 50px;
+  padding-top: 20px;
+  padding-bottom: 22px;
+}
+.bannerBg h5 {
+  font-family: "Poppins", sans-serif;
+  font-weight: 16px;
+  color: #fafafa;
+  margin-left: 50px;
+  margin-bottom: 50px;
+  position: relative;
+}
+.bannerBg h5::after {
+  height: 1px;
+  width: 100px;
+  background: #fafafa;
+  position: absolute;
+  content: "";
+  bottom: -20%;
+  left: 0%;
+}
+/* Banner Part End  */
+
+/* Category Part Start  */
+#categoryPart {
+  padding-top: 153px;
+  padding-bottom: 95px;
+  border-bottom: 1px solid #000;
+}
+.commonTitle h5 {
+  color: #db4444;
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  font-size: 16px;
+  position: relative;
+  padding-left: 30px;
+}
+.commonTitle h5::after {
+  position: absolute;
+  background: #db4444;
+  height: 40px;
+  width: 20px;
+  content: "";
+  bottom: -70%;
+  left: 0%;
+  border-radius: 4px;
+}
+.commonTitle h3 {
+  padding-top: 20px;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  font-size: 36px;
+  color: #000000;
+  padding-bottom: 60px;
+}
+.commonTitle i {
+  margin-top: 20px;
+  font-size: 24px;
+  color: #000000;
+  background: #f5f5f5;
+  border-radius: 50%;
+  height: 46px;
+  width: 46px;
+  padding-top: 20%;
+  margin-left: 10px;
+}
+.categoryItem {
+  padding: 24px;
+  border: 1px solid #00000030;
+  border-radius: 4px;
+  text-align: center;
+  transition: 0.4s;
+}
+.categoryItem i {
+  color: #000;
+  font-size: 50px;
+  transition: 0.4s;
+}
+.categoryItem h4 {
+  padding-top: 16px;
+  font-size: 16px;
+  font-weight: 400;
+  font-family: "Poppins", sans-serif;
+  transition: 0.4s;
+  color: #000000;
+}
+.categoryItem:hover i {
+  color: #ffffff;
+}
+.categoryItem:hover h4 {
+  color: #ffffff;
+}
+.categoryItem:hover {
+  background: #db4444;
+}
+/* Category Part End  */
+
+/* Offer Part Start  */
+#offerPart {
+  padding-top: 27px;
+  padding-bottom: 122px;
+}
+.btnRight {
+  padding: 16px 48px;
+  background: #db4444;
+  border-radius: 4px;
+}
+.btnRight a {
+  color: #ffffff;
+  font-family: "Poppins", sans-serif;
+  font-weight: 500;
+  font-size: 16px;
+}
+.offerItem h5 {
+  padding-top: 16px;
+  padding-bottom: 8px;
+  font-family: "Poppins", sans-serif;
+  font-weight: 500;
+  font-size: 16px;
+  color: #000;
+}
+.offerItem h4 {
+  font-family: "Poppins", sans-serif;
+  font-weight: 500;
+  font-size: 16px;
+  color: #db4444;
+}
+.offerItem span {
+  text-decoration: line-through;
+  color: #757575;
+}
+.offerItem i {
+  color: #ffad33;
+  font-size: 15px;
+}
+.offerItem a {
+  color: #757575;
+}
+.offerBanner {
+  background: url(../images/banner-2.png);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  padding-top: 70px;
+  padding-bottom: 70px;
+  margin-top: 122px;
+  padding-left: 56px;
+}
+.offerBanner h6 {
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  font-size: 16px;
+  color: #00ff66;
+}
+.offerBanner h2 {
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  font-size: 48px;
+  line-height: 60px;
+  color: #fafafa;
+  padding-bottom: 32px;
+}
+.offerCircle {
+  height: 62px;
+  width: 62px;
+  border-radius: 50%;
+  background: #fafafa;
+  position: relative;
+}
+
+.offerCircle h5 {
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  font-size: 16px;
+  color: #000000;
+  position: absolute;
+  top: 30%;
+  left: 30%;
+  text-align: center;
+}
+.offerCircle p {
+  padding-top: 18px;
+  font-weight: 400;
+  font-size: 11px;
+  font-family: "Poppins", sans-serif;
+  color: #000;
+  position: absolute;
+  top: 30%;
+  left: 25%;
+  text-align: center;
+}
+.offerBtn a {
+  padding: 16px 48px;
+  background: #00ff66;
+  border-radius: 4px;
+  font-family: "Poppins", sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+  color: #fafafa;
+  margin-top: 40px;
+}
+
+/* Offer Part End  */
+
+/* Product Part Start  */
+.mt-60px {
+  margin-top: 60px;
+}
+.offerFlex {
+  display: flex;
+}
+.stars {
+  padding-left: 8px;
+  padding-top: -10px;
+  margin-top: -7px;
+}
+.starAsh {
+  color: #757575 !important;
+}
+.positionOffer {
+  position: relative;
+}
+.picturePosition {
+  position: absolute;
+  top: 70%;
+  width: 100%;
+  background: #000;
+  color: #fafafa;
+  border-bottom-right-radius: 4px;
+  border-bottom-left-radius: 4px;
+  padding-top: 8px;
+  padding-bottom: 8px;
+  text-align: center;
+  opacity: 0;
+  transition: 0.4s;
+  font-family: "Poppins", sans-serif;
+  font-weight: 500;
+  font-size: 16px;
+}
+.positionOffer:hover .picturePosition {
+  opacity: 1;
+}
+.productBtn {
+  margin-top: 76px;
+}
+.productBtn a {
+  padding: 16px 48px;
+  background: #db4444;
+  border-radius: 4px;
+  color: #fafafa;
+  font-family: "Poppins", sans-serif;
+  font-weight: 500;
+  font-size: 16px;
+}
+/* Product Part End  */
+
+/* Feature Part Start  */
+#featurePart {
+  padding-top: 42px;
+  padding-bottom: 167px;
+}
+.featureItemLeft {
+  background: url(../images/feature-1.png);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  padding-top: 446px;
+  padding-bottom: 32px;
+
+  padding-left: 32px;
+}
+.featureRightTop {
+  background: url(../images/feature-2.png);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  padding-top: 138px;
+  padding-bottom: 24px;
+
+  padding-left: 24px;
+}
+.featureRightBOne {
+  background: url(../images/feature-3.png);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  padding-top: 175px;
+  padding-bottom: 24px;
+
+  padding-left: 24px;
+}
+.featureRightBTwo {
+  background: url(../images/feature-3.png);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  padding-top: 175px;
+  padding-bottom: 24px;
+
+  padding-left: 24px;
+}
+/* Feature Part End  */

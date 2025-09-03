@@ -1,0 +1,42 @@
+/* Extra small devices */
+@media (max-width: 575.98px) {
+  #headerTop h5 {
+    line-height: 24px;
+  }
+  .commonTitle i {
+    margin-bottom: 20px;
+  }
+  .categoryItem {
+    padding: 24px;
+    border: 1px solid #00000030;
+    border-radius: 4px;
+    text-align: center;
+    transition: 0.4s;
+    margin-bottom: 20px;
+  }
+  .btnRight {
+    padding: 16px 0px;
+    background: #db4444;
+    border-radius: 4px;
+    text-align: center;
+  }
+  .offerItem {
+    margin-top: 20px;
+  }
+}
+
+/* Small devices */
+@media (min-width: 576px) and (max-width: 767.98px) {
+}
+
+/* Medium devices */
+@media (min-width: 768px) and (max-width: 991.98px) {
+}
+
+/* Large devices */
+@media (min-width: 992px) and (max-width: 1199.98px) {
+}
+
+/* Extra large devices  */
+@media (min-width: 1200px) {
+}
